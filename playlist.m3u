@@ -1,0 +1,3 @@
+#EXTM3U x-tvg-url="http://81735-camp.ott-di.com/xmltv.php?username=a5d1dfab66&password=acaa60bdd919"
+#EXTINF:-1, Toate canalele
+http://81735-camp.ott-di.com/get.php?username=a5d1dfab66&password=acaa60bdd919&type=m3u_plus&output=ts
